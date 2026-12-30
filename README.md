@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="_Relogon.png" width="119" height="119" alt="Relogon icon" />
+  <img align="center" height="119" width="119" hspace="16" style="margin-right: 16px;" src="_Relogon.png" alt="Relogon icon" />
 </p>
 
-# Relogon — single click PC restart without re-entering a password
+<h1 align="center">Relogon</h1>
 
-**English** | [Русский](README.ru.md)
+<p align="center"><strong>English</strong> | <a href="README.ru.md">Русский</a></p>
 
-one-click restart from **.exe** with **no UAC prompt**,
-unless you do a **manual** restart, in which case you enter the password **as usual**
+one-click Windows restart from **.exe** without **re-entering a password** and **UAC prompt**, unless you do a **manual** restart, in which case you enter the password **as usual**
+<br clear="left" />
 
 ---
 
