@@ -1,4 +1,6 @@
-<img align="left" height="119" width="119" hspace="16" style="margin-right: 16px;" src="_Relogon.png" alt="Relogon icon" />
+<p align="center">
+  <img src="_Relogon.png" width="119" height="119" alt="Relogon icon" />
+</p>
 
 # Relogon — single click PC restart without re-entering a password
 
@@ -6,7 +8,6 @@
 
 one-click restart from **.exe** with **no UAC prompt**,
 unless you do a **manual** restart, in which case you enter the password **as usual**
-<br clear="left" />
 
 ---
 

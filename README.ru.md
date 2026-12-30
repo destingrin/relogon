@@ -1,4 +1,6 @@
-<img align="left" height="119" width="119" hspace="16" style="margin-right: 16px;" src="_Relogon.png" alt="Иконка Relogon" />
+<p align="center">
+  <img src="_Relogon.png" width="119" height="119" alt="Иконка Relogon" />
+</p>
 
 # Relogon — перезапуск ПК в один клик без повторного ввода пароля
 
@@ -6,7 +8,6 @@
 
 перезапуск в один клик из **.exe** **без UAC-запроса**,
 а при **ручной** перезагрузке пароль вводится **как обычно**
-<br clear="left" />
 
 ---
 
